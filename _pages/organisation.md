@@ -8,19 +8,18 @@ nav_order: 3
 categories: ["Chairs","PC Members"]
 profiles:
   - align: right
-    image: hari.png
+    image: hari.jpeg
     content: about_hari.md
     image_circular: no
     role: "Chairs"
 
   - align: left
-    image: nelly.jpg
+    image: nelly.png
     content: about_nelly.md
     image_circular: no
     role: "Chairs"
   
   - align: right
-    image: dominique.png
     content: about_juniors.md
     image_circular: no
     role: "Chairs"
