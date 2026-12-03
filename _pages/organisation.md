@@ -97,12 +97,6 @@ profiles:
     role: PC Members
 
   - align: left
-    image: committee/petra_selmer.jpg
-    description: <br><br> Petra Selmer, Bloomberg, United Kingdom
-    image_circular: yes
-    role: PC Members
-
-  - align: left
     image: committee/storl.jpg
     description: <br><br> Uta Störl, University of Hagen, Germany
     image_circular: yes

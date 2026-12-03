@@ -2,10 +2,10 @@
 layout: profiles
 permalink: /invited/
 title: invited speakers
-description: the invited keynotes and the panelist of this workshop edition
+description: The invited keynotes and the panelist of this workshop edition
 nav: true
 nav_order: 4
-categories: ["Property Graph Transformations in Action: From Data Integration to Causal Analysis", "Trigger Graphs & Probabilistic Equivalence: Towards Scalable and Efficient Neurosymbolic Learning and Inference."]
+categories: ["TBA", "TBA."]
 # categories: ["Keynote Speakers", "Panelists"]
 
 profiles:
@@ -16,13 +16,13 @@ profiles:
     image: angela.jpeg
     content: keynote2.md
     image_circular: false # crops the image to make it circular
-    role: "Property Graph Transformations in Action: From Data Integration to Causal Analysis"
+    role: "TBA"
 
   - align: right
     image: efi.png
     content: keynote1.md
     image_circular: false # crops the image to make it circular
-    role: "Trigger Graphs & Probabilistic Equivalence: Towards Scalable and Efficient Neurosymbolic Learning and Inference."
+    role: "TBA."
 
   
   # - align: right
