@@ -96,12 +96,6 @@ profiles:
     image_circular: yes
     role: PC Members
 
-  - align: left
-    image: committee/storl.jpg
-    description: <br><br> Uta Störl, University of Hagen, Germany
-    image_circular: yes
-    role: PC Members
-
 ---
 
   # - align: right
