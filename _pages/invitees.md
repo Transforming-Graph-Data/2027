@@ -13,13 +13,13 @@ profiles:
   # and create one content file for each profile inside _pages/
 
   - align: left
-    image: angela.jpeg
+    #image: angela.jpeg
     content: keynote2.md
     image_circular: false # crops the image to make it circular
     role: "TBA"
 
   - align: right
-    image: efi.png
+    #image: efi.png
     content: keynote1.md
     image_circular: false # crops the image to make it circular
     role: "TBA."
