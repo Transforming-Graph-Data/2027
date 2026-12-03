@@ -8,29 +8,23 @@ nav_order: 3
 categories: ["Chairs","PC Members"]
 profiles:
   - align: right
-    image: anna.png
-    content: about_anna.md
+    image: hari.png
+    content: about_hari.md
     image_circular: no
     role: "Chairs"
 
   - align: left
-    image: stefania.jpg
-    content: about_stefania.md
+    image: nelly.jpg
+    content: about_nelly.md
     image_circular: no
     role: "Chairs"
   
   - align: right
-    image: riccardo.png
-    content: about_riccardo.md
+    image: dominique.png
+    content: about_juniors.md
     image_circular: no
     role: "Chairs"
-
-  - align: left
-    image: committee/barret.jpg
-    description: <br><br> Nelly Barret, INSA Lyon & LIRIS, France
-    image_circular: yes
-    role: PC Members
-    
+   
   - align: left
     image: committee/bugiotti.jpg
     description: <br><br> Francesca Bugiotti, Laboratoire Interdisciplinaire des Sciences du Numérique (LISN), France
