@@ -58,7 +58,7 @@ This year, we particularly also encourage contributions beyond the database comm
   
 **Vision papers** should describe graph transformation use cases/scenarios that push the limits of existing solutions. These should motivate the importance of the studied use case, present gaps in the state-of-the-art, and lay out directions for addressing these.
   
-The expected format for all submissions is **six pages in CEUR Double Column Format**.
+The expected format for all submissions is **six pages in CEUR <u>Single</u> Column Format**. Research papers should have at least 10 pages, while application and vision papers should have 5-9 pages.
 
 ## Conflicts of Interest (COI) Policy
 
@@ -66,3 +66,7 @@ The expected format for all submissions is **six pages in CEUR Double Column For
 * TGD will employ **single-blind reviewing**, following the EDBT/ICDT 2026 Joint Conference policy. Submissions must include the names and affiliations of all authors. At the same time, reviewers remain anonymous and respect the guidelines of diversity & inclusion in writing upheld by EDBT/ICDT, SIGMOD, and VLDB.  
 * Upon submitting a paper, the authors may indicate PC members that they deem unsuitable for reviewing their submission due to a conflict of interest (defined following the EDBT/ICDT 2026 criteria). PC members will also be given the list of submitting authors and asked to identify those they deem to be in a conflict of interest. The PC chairs will analyse the conflicts of interest declared by authors and PC members to identify any potentially spurious conflicts.  
 * A senior PC member or external reviewer will be designated to handle papers that have a COI with the organisers.  
+
+## Usage of generative AI / LLMs / Chatbots
+As stated on EDBT/ICDT website:
+>This policy is based on [ACM’s policy on authorship](https://www.acm.org/publications/policies/new-acm-policy-on-authorship). Generative AI tools and technologies, such as ChatGPT, may not be listed as authors. The use of generative AI tools and technologies to create content is permitted but must be fully disclosed.
